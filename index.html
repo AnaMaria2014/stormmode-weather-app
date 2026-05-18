@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>StormMode Weather</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <main class="weather-app">
+
+    <section class="weather-card">
+
+      <div class="app-header">
+        <div>
+          <p class="app-label">Storm Tracker</p>
+          <h1>StormMode</h1>
+        </div>
+
+        <div class="status-pill">
+          <span></span>
+          Live Weather
+        </div>
+      </div>
+
+      <form class="search-box">
+        <input type="text" id="cityInput" placeholder="Search city..." autocomplete="off" />
+        <button type="submit">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+      </form>
+
+      <div class="weather-main">
+        <div>
+          <p class="location" id="location">Ballymena</p>
+          <p class="date" id="date">Today</p>
+        </div>
+
+        <div class="weather-icon" id="weatherIcon">
+          <i class="fa-solid fa-cloud-bolt"></i>
+        </div>
+      </div>
+
+      <div class="temperature-box">
+        <h2 id="temperature">12°C</h2>
+        <p id="condition">Stormy atmosphere</p>
+      </div>
+
+      <div class="weather-details">
+        <div class="detail-card">
+          <i class="fa-solid fa-wind"></i>
+          <div>
+            <p>Wind</p>
+            <h4 id="wind">18 km/h</h4>
+          </div>
+        </div>
+
+        <div class="detail-card">
+          <i class="fa-solid fa-droplet"></i>
+          <div>
+            <p>Humidity</p>
+            <h4 id="humidity">72%</h4>
+          </div>
+        </div>
+
+        <div class="detail-card">
+          <i class="fa-solid fa-temperature-half"></i>
+          <div>
+            <p>Feels Like</p>
+            <h4 id="feelsLike">10°C</h4>
+          </div>
+        </div>
+
+        <div class="detail-card">
+          <i class="fa-solid fa-eye"></i>
+          <div>
+            <p>Visibility</p>
+            <h4 id="visibility">8 km</h4>
+          </div>
+        </div>
+      </div>
+
+      <p class="error-message" id="errorMessage"></p>
+
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
